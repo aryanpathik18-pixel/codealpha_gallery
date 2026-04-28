@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Image Gallery</title>
+    <meta name="description" content="A dynamic, responsive image gallery with filtering and lightbox functionality.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="gallery-header">
+        <h1>Creative Portfolio</h1>
+        <p>Explore my collection of works. Filter by category to see more.</p>
+        
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="architecture">Architecture</button>
+            <button class="filter-btn" data-filter="abstract">Abstract</button>
+        </div>
+    </header>
+
+    <main class="gallery-container">
+        <!-- Gallery Items -->
+        <div class="gallery-item" data-category="nature">
+            <div class="image-wrapper">
+                <img src="assets/nature1.png" alt="Nature Landscape" class="gallery-img">
+                <div class="image-overlay">
+                    <span class="category-tag">Nature</span>
+                    <button class="view-btn"><i class="fas fa-expand"></i> View</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="nature">
+            <div class="image-wrapper">
+                <img src="assets/nature2.png" alt="Mystical Forest" class="gallery-img">
+                <div class="image-overlay">
+                    <span class="category-tag">Nature</span>
+                    <button class="view-btn"><i class="fas fa-expand"></i> View</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="architecture">
+            <div class="image-wrapper">
+                <img src="assets/architecture1.png" alt="Modern Skyscraper" class="gallery-img">
+                <div class="image-overlay">
+                    <span class="category-tag">Architecture</span>
+                    <button class="view-btn"><i class="fas fa-expand"></i> View</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="architecture">
+            <div class="image-wrapper">
+                <img src="assets/architecture2.png" alt="Minimalist Interior" class="gallery-img">
+                <div class="image-overlay">
+                    <span class="category-tag">Architecture</span>
+                    <button class="view-btn"><i class="fas fa-expand"></i> View</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="abstract">
+            <div class="image-wrapper">
+                <img src="assets/abstract1.png" alt="Abstract Waves" class="gallery-img">
+                <div class="image-overlay">
+                    <span class="category-tag">Abstract</span>
+                    <button class="view-btn"><i class="fas fa-expand"></i> View</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="abstract">
+            <div class="image-wrapper">
+                <img src="assets/abstract2.png" alt="Geometric Shapes" class="gallery-img">
+                <div class="image-overlay">
+                    <span class="category-tag">Abstract</span>
+                    <button class="view-btn"><i class="fas fa-expand"></i> View</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-overlay"></div>
+        <div class="lightbox-content">
+            <button class="close-lightbox"><i class="fas fa-times"></i></button>
+            <img id="lightbox-img" src="" alt="Lightbox Image">
+            <div class="lightbox-controls">
+                <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
